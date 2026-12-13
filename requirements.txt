@@ -1,0 +1,10 @@
+# Core Runtime Engine
+pygame-ce>=2.5.0
+numpy>=1.24.0
+
+# Testing & Quality
+pytest>=7.4.0
+
+# Build & Packaging
+pyinstaller>=6.0.0
+pygbag>=0.8.0

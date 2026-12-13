@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hexentropy"
+version = "1.0.0"
+description = "A turn-based, infinite, procedurally-simulated hex-grid roguelike where movement perturbs a living cellular-automaton entropy field."
+readme = "README.md"
+authors = [
+    { name = "Hex Entropy Core Team" }
+]
+license = { text = "MIT" }
+keywords = ["game", "roguelike", "pygame", "cellular-automata", "procedural", "hex-grid"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: X11 Applications",
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Games/Entertainment :: Turn Based Strategy",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pygame-ce>=2.5.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pyinstaller>=6.0.0",
+    "pygbag>=0.8.0",
+]
+
+[project.scripts]
+hexentropy = "hexentropy.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["hexentropy*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra -q"

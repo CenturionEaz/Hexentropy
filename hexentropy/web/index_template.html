@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hex Entropy - The Living Hex Roguelike (Web Edition)</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #080c14;
+            color: #00f0ff;
+            font-family: 'Consolas', 'Courier New', monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        #header {
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #00f0ff;
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.7);
+            letter-spacing: 4px;
+        }
+
+        p.subtitle {
+            color: #ff3c9b;
+            font-size: 0.9rem;
+            margin-top: 4px;
+        }
+
+        #canvas-container {
+            position: relative;
+            box-shadow: 0 0 30px rgba(0, 240, 255, 0.25);
+            border: 2px solid #00f0ff;
+            border-radius: 6px;
+            background: #000;
+        }
+
+        canvas {
+            display: block;
+            outline: none;
+        }
+
+        #controls-panel {
+            margin-top: 14px;
+            display: flex;
+            gap: 20px;
+            font-size: 0.82rem;
+            color: #a0c0e0;
+            background: rgba(16, 24, 38, 0.85);
+            padding: 10px 24px;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 240, 255, 0.3);
+        }
+
+        .key-badge {
+            background: #102436;
+            color: #fff;
+            padding: 2px 6px;
+            border-radius: 3px;
+            border: 1px solid #00f0ff;
+            margin-right: 4px;
+        }
+
+        #status-bar {
+            margin-top: 8px;
+            font-size: 0.75rem;
+            color: #6080a0;
+        }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <h1>HEX ENTROPY</h1>
+        <p class="subtitle">"You are not escaping a maze. You are constantly creating and destroying it."</p>
+    </div>
+
+    <div id="canvas-container">
+        <canvas id="canvas" width="1280" height="720" tabindex="0"></canvas>
+    </div>
+
+    <div id="controls-panel">
+        <div><span class="key-badge">W/E/D/X/Z/A</span> 6-Direction Move</div>
+        <div><span class="key-badge">S/Space</span> Wait Turn</div>
+        <div><span class="key-badge">1 - 6</span> Abilities</div>
+        <div><span class="key-badge">Mouse</span> Click to Move</div>
+        <div><span class="key-badge">F12</span> Screenshot</div>
+    </div>
+
+    <div id="status-bar">
+        Pygame-CE WebAssembly Engine powered by pygbag | 100% Procedural Audio & Visuals
+    </div>
+</body>
+</html>
